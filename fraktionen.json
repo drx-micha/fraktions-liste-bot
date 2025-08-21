@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Polizei",
+    "leitung": null
+  },
+  {
+    "name": "Rettungsdienst",
+    "leitung": true
+  },
+  {
+    "name": "Mechaniker",
+    "leitung": null
+  }
+]
