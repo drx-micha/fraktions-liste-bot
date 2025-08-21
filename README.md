@@ -1,5 +1,7 @@
 # Fraktionen-Bot (discord.js v14)
 
+Weil das ja jemand verkauft aktuell, wobei das nicht viel Arbeit an sich ist, habe ich das hier mal nachgebaut, nicht ganz wie er es hatte bestimmt aber es ist trotzdem was gutes geworden meiner Meinung nach
+
 ## Setup
 1. `npm i`
 2. `config.js` mit Token/ClientID ausfüllen und optional Presence anpassen
